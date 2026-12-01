@@ -138,22 +138,22 @@ const MEP_ONLY = ['arch', 'mech', 'plumb', 'elec', 'mgmt']
 const REVIEW_ONLY = ['mech', 'plumb', 'elec', 'mgmt']
 
 const projectSeeds: ProjectSeed[] = [
-  { id: 'p1', code: 'ECE-KSA-26-031', name: 'مصنع السويدي إليكتريك — الدمام', client: 'السويدي إليكتريك', location: 'الدمام — السعودية', category: cat.industrial, managerId: 'u-pm1', templateId: 't-integrated', deadlineInDays: 20, flow: [3, 30, [90, 100, 60]] },
-  { id: 'p2', code: 'ECE-EG-26-118', name: 'مركز أسوان للقلب — مراجعة وهندسة قيمية', client: 'مؤسسة مجدي يعقوب للقلب', location: 'أسوان', category: cat.medical, managerId: 'u-pm2', templateId: 't-ve', departmentIds: REVIEW_ONLY, deadlineInDays: 3, flow: [1, 30, [20]] },
-  { id: 'p3', code: 'ECE-EG-26-104', name: 'مستشفى الحرية — كربة', client: 'مستشفى الحرية', location: 'كربة، مصر الجديدة', category: cat.medical, managerId: 'u-pm1', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 25, flow: [2, 50, [40, 110]] },
-  { id: 'p4', code: 'ECE-KSA-26-027', name: 'فندق فوكو — الرياض', client: 'VOCO Hotels (IHG)', location: 'الرياض — السعودية', category: cat.hospitality, managerId: 'u-admin', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 6, flow: [4, 20, [50, 90, 70, 60]] },
-  { id: 'p5', code: 'ECE-EG-26-097', name: 'مونديليز — خط إنتاج الحلوى (BEA Candy)', client: 'مونديليز إيجيبت', location: 'مصنع BEA', category: cat.fmcg, managerId: 'u-pm1', templateId: 't-mep', deadlineInDays: 14, flow: [1, 100, [45]] },
-  { id: 'p6', code: 'ECE-KSA-26-033', name: 'تامر لوجستيكس — مستودعات سدير', client: 'مجموعة تامر', location: 'سدير — السعودية', category: cat.logistics, managerId: 'u-pm2', templateId: 't-integrated', deadlineInDays: 50, flow: [0, 60, []] },
+  { id: 'p1', code: 'ECE-KSA-26-031', name: 'مصنع السويدي إليكتريك — الدمام', client: 'السويدي إليكتريك', location: 'الدمام — السعودية', category: cat.industrial, managerId: 'u-pm1', templateId: 't-integrated', deadlineInDays: 35, flow: [1, 40, [70]] },
+  { id: 'p2', code: 'ECE-EG-26-118', name: 'مركز أسوان للقلب — مراجعة وهندسة قيمية', client: 'مؤسسة مجدي يعقوب للقلب', location: 'أسوان', category: cat.medical, managerId: 'u-pm2', templateId: 't-ve', departmentIds: REVIEW_ONLY, deadlineInDays: 14, flow: [1, 8, [16]] },
+  { id: 'p3', code: 'ECE-EG-26-104', name: 'مستشفى الحرية — كربة', client: 'مستشفى الحرية', location: 'كربة، مصر الجديدة', category: cat.medical, managerId: 'u-pm1', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 28, flow: [2, 24, [36, 70]] },
+  { id: 'p4', code: 'ECE-KSA-26-027', name: 'فندق فوكو — الرياض', client: 'VOCO Hotels (IHG)', location: 'الرياض — السعودية', category: cat.hospitality, managerId: 'u-admin', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 21, flow: [4, 6, [36, 70, 50, 48]] },
+  { id: 'p5', code: 'ECE-EG-26-097', name: 'مونديليز — خط إنتاج الحلوى (BEA Candy)', client: 'مونديليز إيجيبت', location: 'مصنع BEA', category: cat.fmcg, managerId: 'u-pm1', templateId: 't-mep', deadlineInDays: 20, flow: [1, 30, [40]] },
+  { id: 'p6', code: 'ECE-KSA-26-033', name: 'تامر لوجستيكس — مستودعات سدير', client: 'مجموعة تامر', location: 'سدير — السعودية', category: cat.logistics, managerId: 'u-pm2', templateId: 't-integrated', deadlineInDays: 60, flow: [0, 20, []] },
   { id: 'p7', code: 'ECE-EG-26-082', name: 'كورونا — المصنع الجديد', client: 'كورونا', location: 'مصر', category: cat.fmcg, managerId: 'u-pm2', templateId: 't-mep', deadlineInDays: -2, flow: [6, 200, [40, 90, 60, 70, 20, 45]] },
-  { id: 'p8', code: 'ECE-EG-26-121', name: 'شيبسي أسيوط — خط Amix', client: 'شيبسي (بيبسيكو)', location: 'أسيوط', category: cat.fmcg, managerId: 'u-pm1', templateId: 't-ve', departmentIds: REVIEW_ONLY, deadlineInDays: 1, flow: [3, 10, [20, 22, 18]] },
-  { id: 'p9', code: 'ECE-EG-26-109', name: 'سنو سيتي — سيتي ستارز', client: 'عبدالله العثيم للترفيه', location: 'سيتي ستارز، مدينة نصر', category: cat.commercial, managerId: 'u-pm2', templateId: 't-mep', deadlineInDays: 10, flow: [3, 80, [40, 85, 70]] },
-  { id: 'p10', code: 'ECE-EG-26-101', name: 'كورنرستون — ذا كيرف', client: 'كورنرستون للتطوير', location: 'ذا كيرف، العاصمة الإدارية', category: cat.admin, managerId: 'u-pm1', templateId: 't-integrated', deadlineInDays: 4, flow: [5, 30, [90, 95, 70, 65, 75]] },
-  { id: 'p11', code: 'ECE-EG-26-115', name: 'فور سيزونز — العائمة النيلية الأولى', client: 'فور سيزونز', location: 'النيل، القاهرة', category: cat.hospitality, managerId: 'u-pm2', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 30, flow: [2, 20, [45, 90]] },
-  { id: 'p12', code: 'ECE-EG-26-112', name: 'حورس للأدوية — مبنى الإنتاج', client: 'حورس فارما', location: 'مصر', category: cat.pharma, managerId: 'u-admin', templateId: 't-integrated', deadlineInDays: 40, flow: [1, 40, [100]] },
-  { id: 'p13', code: 'ECE-KSA-26-036', name: 'صدر لوجستيكس — مركز الرياض', client: 'صدر لوجستيكس', location: 'الرياض — السعودية', category: cat.logistics, managerId: 'u-pm1', templateId: 't-mep', deadlineInDays: 70, flow: [0, 10, []] },
+  { id: 'p8', code: 'ECE-EG-26-121', name: 'شيبسي أسيوط — خط Amix', client: 'شيبسي (بيبسيكو)', location: 'أسيوط', category: cat.fmcg, managerId: 'u-pm1', templateId: 't-ve', departmentIds: REVIEW_ONLY, deadlineInDays: 10, flow: [3, 22, [18, 20, 16]] },
+  { id: 'p9', code: 'ECE-EG-26-109', name: 'سنو سيتي — سيتي ستارز', client: 'عبدالله العثيم للترفيه', location: 'سيتي ستارز، مدينة نصر', category: cat.commercial, managerId: 'u-pm2', templateId: 't-mep', deadlineInDays: 16, flow: [3, 96, [40, 80, 55]] },
+  { id: 'p10', code: 'ECE-EG-26-101', name: 'كورنرستون — ذا كيرف', client: 'كورنرستون للتطوير', location: 'ذا كيرف، العاصمة الإدارية', category: cat.admin, managerId: 'u-pm1', templateId: 't-integrated', deadlineInDays: 24, flow: [4, 22, [80, 85, 60, 50]] },
+  { id: 'p11', code: 'ECE-EG-26-115', name: 'فور سيزونز — العائمة النيلية الأولى', client: 'فور سيزونز', location: 'النيل، القاهرة', category: cat.hospitality, managerId: 'u-pm2', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 18, flow: [1, 110, [40]] },
+  { id: 'p12', code: 'ECE-EG-26-112', name: 'حورس للأدوية — مبنى الإنتاج', client: 'حورس فارما', location: 'مصر', category: cat.pharma, managerId: 'u-admin', templateId: 't-integrated', deadlineInDays: 30, flow: [1, 50, [80]] },
+  { id: 'p13', code: 'ECE-KSA-26-036', name: 'صدر لوجستيكس — مركز الرياض', client: 'صدر لوجستيكس', location: 'الرياض — السعودية', category: cat.logistics, managerId: 'u-pm1', templateId: 't-mep', deadlineInDays: 50, flow: [0, 36, []] },
   { id: 'p14', code: 'ECE-EG-26-074', name: 'الأهرام للمشروبات — غرفة التبريد والكمبروسورات', client: 'الأهرام للمشروبات', location: 'مصر', category: cat.fmcg, managerId: 'u-pm2', templateId: 't-mep', deadlineInDays: -12, flow: [6, 400, [40, 80, 60, 60, 20, 40]] },
   { id: 'p15', code: 'ECE-EG-26-069', name: 'ابن سينا فارما — مستودع طنطا', client: 'ابن سينا فارما', location: 'طنطا', category: cat.logistics, managerId: 'u-pm1', templateId: 't-ve', departmentIds: REVIEW_ONLY, deadlineInDays: -20, flow: [4, 500, [22, 20, 23, 14]] },
-  { id: 'p16', code: 'ECE-EG-26-106', name: 'جي دبليو ماريوت — قاعة الحفلات', client: 'جي دبليو ماريوت القاهرة', location: 'القاهرة', category: cat.hospitality, managerId: 'u-admin', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 2, flow: [5, 30, [45, 95, 70, 70, 20]] },
+  { id: 'p16', code: 'ECE-EG-26-106', name: 'جي دبليو ماريوت — قاعة الحفلات', client: 'جي دبليو ماريوت القاهرة', location: 'القاهرة', category: cat.hospitality, managerId: 'u-admin', templateId: 't-mep', departmentIds: MEP_ONLY, deadlineInDays: 3, flow: [5, 12, [40, 80, 60, 55, 18]] },
 ]
 
 type InqSeed = {
@@ -175,13 +175,13 @@ const inqSeeds: InqSeed[] = [
   { id: 'i4', projectId: 'p1', from: 'u-arch', to: ['civil'], assignees: ['u-civil-head'], priority: 'low', hoursAgo: 120, title: 'البحور الإنشائية لصالة الإنتاج', text: 'هل البحور 30 م نهائية؟ محتاجين نثبت أماكن الأوناش العلوية ومسارات الحركة.', reply: { by: 'u-civil-head', afterMin: 40, text: 'البحور 30 م نهائية، مع كمرات أوناش 20 طن على المحورين B و E.' }, closedAfterH: 24 },
   { id: 'i5', projectId: 'p12', from: 'u-civil-head', to: ['arch'], assignees: ['u-arch'], priority: 'normal', hoursAgo: 50, title: 'مناسيب أرضيات المناطق النظيفة (Clean Rooms)', text: 'محتاجين منسوب التشطيب النهائي للمناطق النظيفة لتحديد الـ drop في البلاطة.', reply: { by: 'u-arch', afterMin: 30 * 60, text: 'المنسوب +0.10 مع drop 5 سم لأرضيات الإيبوكسي.' } },
   { id: 'i6', projectId: 'p9', from: 'u-elec-1', to: ['mech'], assignees: ['u-mech-1'], priority: 'urgent', hoursAgo: 9, title: 'أماكن لوحات التحكم لوحدات تبريد صالة الجليد', text: 'محتاجين أماكن لوحات التحكم الخاصة بوحدات الـ Chillers لصالة الجليد لتحديد مسارات الكابلات.', reply: { by: 'u-mech-1', afterMin: 95, text: 'اللوحات على الحائط الشرقي لغرفة المعدات، ومرفق المسقط المحدث.' } },
-  { id: 'i7', projectId: 'p9', from: 'u-pm2', to: ['elec'], priority: 'urgent', hoursAgo: 5, title: 'تأخير التصميم الكهربائي — سنو سيتي', text: 'التصميم الكهربائي متجاوز المدة المحددة وموعد التسليم بعد 10 أيام. برجاء تحديد موعد نهائي للتسليم اليوم.' },
+  { id: 'i7', projectId: 'p9', from: 'u-pm2', to: ['elec'], priority: 'urgent', hoursAgo: 8, title: 'تأخير التصميم الكهربائي — سنو سيتي', text: 'التصميم الكهربائي متجاوز المدة المحددة وموعد التسليم بعد 10 أيام. برجاء تحديد موعد نهائي للتسليم اليوم.' },
   { id: 'i8', projectId: 'p3', from: 'u-plumb-1', to: ['arch'], assignees: ['u-arch-1'], priority: 'normal', hoursAgo: 20, title: 'غرفة مانيفولد الأكسجين', text: 'محتاجين غرفة 3×4 م لمانيفولد الأكسجين بالدور الأرضي مع تهوية طبيعية، برجاء تحديد مكانها.', reply: { by: 'u-arch-1', afterMin: 180, text: 'تم تحديدها بجوار المدخل الخدمي الخلفي — اللوحة A-102.' } },
   { id: 'i9', projectId: 'p12', from: 'u-civil-head', to: ['mech', 'plumb'], priority: 'normal', hoursAgo: 14, title: 'فتحات الكمرات لمجاري الهواء ومواسير المياه النقية', text: 'برجاء تحديد كل الفتحات المطلوبة في الكمرات الرئيسية لمبنى الإنتاج قبل نهاية الأسبوع لإنهاء لوحات التسليح.' },
   { id: 'i10', projectId: 'p14', from: 'u-mech-head', to: ['civil'], assignees: ['u-civil-head'], priority: 'urgent', hoursAgo: 260, title: 'قواعد الكمبروسورات وغرفة التبريد', text: 'محتاجين تصميم قواعد لـ 3 كمبروسورات أمونيا وزن كل واحد 5 طن مع عزل الاهتزازات.', reply: { by: 'u-civil-head', afterMin: 150, text: 'تم التصميم والرسومات على السيرفر.' }, closedAfterH: 30 },
   { id: 'i11', projectId: 'p4', from: 'u-admin', to: ['arch', 'mech', 'plumb', 'elec'], priority: 'normal', hoursAgo: 8, title: 'ملاحظات الـ Peer Review — فندق فوكو الرياض', text: 'مرفق ملاحظات المراجعة الداخلية. برجاء كل قسم الرد على البنود الخاصة به قبل إصدار مستندات الطرح.', reply: { by: 'u-mech-head', afterMin: 70, text: 'بنود التكييف تم تعديلها بالكامل.' } },
   { id: 'i12', projectId: 'p6', from: 'u-arch-1', to: ['civil'], priority: 'low', hoursAgo: 4, title: 'نوع الأساسات للمستودعات', text: 'هل الأساسات منفصلة ولا لبشة؟ محتاجين نعرف علشان منسوب أرضية المستودع ورصيف التحميل.' },
-  { id: 'i13', projectId: 'p10', from: 'u-civil-1', to: ['mech'], assignees: ['u-mech-head'], priority: 'urgent', hoursAgo: 7, title: 'أوزان وحدات التكييف على السطح', text: 'محتاجين أوزان وحدات الـ Packaged Units على سطح المبنى لمراجعة البلاطة.' },
+  { id: 'i13', projectId: 'p10', from: 'u-civil-1', to: ['mech'], assignees: ['u-mech-head'], priority: 'urgent', hoursAgo: 2, title: 'أوزان وحدات التكييف على السطح', text: 'محتاجين أوزان وحدات الـ Packaged Units على سطح المبنى لمراجعة البلاطة.' },
   { id: 'i14', projectId: 'p1', from: 'u-elec-1', to: ['arch'], priority: 'normal', hoursAgo: 30, title: 'غرف المحولات والمولدات', text: 'محتاجين غرفة محولات 6×8 م وغرفة مولد 5×7 م، برجاء تحديد مكانهما في الموقع العام.', reply: { by: 'u-arch', afterMin: 300, text: 'تم إضافتهما في الركن الجنوبي الغربي بجوار البوابة الخدمية.' }, closedAfterH: 10 },
   { id: 'i15', projectId: 'p4', from: 'u-plumb-1', to: ['elec'], assignees: ['u-elec'], priority: 'low', hoursAgo: 55, title: 'مصدر تغذية طلمبات الحريق', text: 'هل طلمبات الحريق على مولد الطوارئ؟', reply: { by: 'u-elec', afterMin: 600, text: 'نعم على المولد مع ATS مستقل حسب NFPA 20.' } },
   { id: 'i16', projectId: 'p5', from: 'u-mech-1', to: ['civil'], priority: 'normal', hoursAgo: 30, title: 'نقاط تعليق خطوط الهواء المضغوط', text: 'محتاجين نقاط تعليق لخطوط الهواء المضغوط في سقف صالة خط الحلوى. مرفق المسقط المبدئي.' },
@@ -196,7 +196,7 @@ const inqSeeds: InqSeed[] = [
   { id: 'i25', projectId: 'p14', from: 'u-pm1', to: ['mech'], priority: 'low', hoursAgo: 300, title: 'أرشفة اللوحات النهائية', text: 'برجاء رفع كل اللوحات النهائية المعتمدة على الأرشيف.', reply: { by: 'u-mech-head', afterMin: 120, text: 'تم الرفع بالكامل.' }, closedAfterH: 48 },
   { id: 'i26', projectId: 'p9', from: 'u-mech-1', to: ['civil'], assignees: ['u-civil-1'], priority: 'urgent', hoursAgo: 1, title: 'تعارض دكت التكييف مع كمرة المحور 5', text: 'الدكت الرئيسي لصالة الجليد بيتعارض مع الكمرة عند المحور 5. هل ممكن عمل فتحة 60×40؟' },
   { id: 'i27', projectId: 'p1', from: 'u-civil-2', to: ['elec'], priority: 'normal', hoursAgo: 12, title: 'مسار كابلات الجهد المتوسط', text: 'برجاء تحديد مسار كابلات الجهد المتوسط علشان نراجع الخنادق وغرف التفتيش.', reply: { by: 'u-elec-1', afterMin: 200, text: 'المسار في خندق خرساني على الجانب الغربي — مرفق المقطع.' } },
-  { id: 'i28', projectId: 'p2', from: 'u-pm2', to: ['plumb'], assignees: ['u-plumb-head'], priority: 'urgent', hoursAgo: 6, title: 'مقترح الهندسة القيمية لشبكة الرشاشات', text: 'برجاء الرد على مقترح تقليل أقطار شبكة الرشاشات في الدور الثاني (حساب هيدروليكي) قبل إرسال التقرير للعميل.' },
+  { id: 'i28', projectId: 'p2', from: 'u-pm2', to: ['plumb'], assignees: ['u-plumb-head'], priority: 'urgent', hoursAgo: 5, title: 'مقترح الهندسة القيمية لشبكة الرشاشات', text: 'برجاء الرد على مقترح تقليل أقطار شبكة الرشاشات في الدور الثاني (حساب هيدروليكي) قبل إرسال التقرير للعميل.' },
 ]
 
 type RevSeed = { ago: number; note: string; review?: { code: SubmittalRevision['code']; by: string; afterH: number; comments: string } }
@@ -210,7 +210,7 @@ const subSeeds: SubSeed[] = [
   { id: 'sb2', projectId: 'p1', type: 'design', by: 'u-civil-head', title: 'لوحات تسليح صالة الإنتاج', revs: [{ ago: 30, note: 'لوحات التسليح بعد تنسيق فتحات التكييف والكهرباء.' }] },
   { id: 'sb3', projectId: 'p9', type: 'shop', by: 'u-mech-1', title: 'رسومات تنفيذية لمسارات الدكت — صالة الجليد', revs: [
     { ago: 120, note: 'المسارات الرئيسية والفرعية للدكت.', review: { code: 'C', by: 'u-pm2', afterH: 18, comments: 'تعارض مع كمرة المحور 5، برجاء التنسيق مع المدني وإعادة التقديم.' } },
-    { ago: 90, note: 'تم تعديل المسار عند المحور 5 بعد موافقة المدني على فتحة 60×40.' },
+    { ago: 40, note: 'تم تعديل المسار عند المحور 5 بعد موافقة المدني على فتحة 60×40.' },
   ] },
   { id: 'sb4', projectId: 'p9', type: 'material', by: 'u-elec', title: 'اعتماد لوحات التوزيع الرئيسية (MDB)', revs: [
     { ago: 60, note: 'كتالوج المورد وشهادات المطابقة واختبارات النوع.', review: { code: 'A', by: 'u-pm2', afterH: 6, comments: 'معتمد.' } },
@@ -428,7 +428,7 @@ export function seedData() {
   })
 
   const i1Start = now - 26 * H
-  const i2Start = now - 6 * H
+  const i2Start = now - 2 * H
   const inquiries = ([
     {
       id: 'i1',
@@ -504,6 +504,8 @@ export function seedData() {
     contracts,
     notifications: buildNotifications(projects, inquiries, submittals, contracts, alerts, now),
     alerted: alerts.map((a) => a.key),
+    /** Wall clock the timestamps were last aligned to. The store shifts every date by the elapsed time on load, so the scenario does not rot into "everything is late". */
+    anchoredAt: now,
   }
 }
 

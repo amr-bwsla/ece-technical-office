@@ -521,8 +521,32 @@ export const useStore = create<State & Actions>()(
     },
     {
       name: 'tech-office-demo',
-      version: 8,
-      migrate: () => ({ ...seedData(), lang: 'en' as Lang, currentUserId: 'u-civil-1', loggedIn: false }),
+      version: 9,
+      migrate: (persisted) => {
+        const prev = persisted as { lang?: Lang; currentUserId?: string; loggedIn?: boolean } | undefined
+        return {
+          ...seedData(),
+          lang: prev?.lang === 'ar' || prev?.lang === 'en' ? prev.lang : 'en',
+          currentUserId: prev?.currentUserId ?? 'u-civil-1',
+          loggedIn: !!prev?.loggedIn,
+        }
+      },
+      // Keep the seeded scenario pinned to "now". Real days passing used to push every open task past its SLA.
+      merge: (persisted, current) => {
+        const saved = (persisted ?? {}) as Partial<State>
+        const drift = typeof saved.anchoredAt === 'number' ? Date.now() - saved.anchoredAt : 0
+        const canShift = drift > 60_000 && saved.projects && saved.inquiries && saved.submittals && saved.contracts && saved.notifications
+        const shifted = canShift
+          ? {
+              projects: shiftTimes(saved.projects, -drift),
+              inquiries: shiftTimes(saved.inquiries, -drift),
+              submittals: shiftTimes(saved.submittals, -drift),
+              contracts: shiftTimes(saved.contracts, -drift),
+              notifications: shiftTimes(saved.notifications, -drift),
+            }
+          : {}
+        return { ...current, ...saved, ...shifted, anchoredAt: Date.now(), toast: null } as typeof current
+      },
       partialize: ({ toast: _toast, ...rest }) => rest,
       storage: createJSONStorage(() => ({
         getItem: (k) => localStorage.getItem(k),
