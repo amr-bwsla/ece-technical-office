@@ -138,6 +138,8 @@ const EN: Record<string, string> = {
   'برجاء تحديد مسار كابلات الجهد المتوسط علشان نراجع الخنادق وغرف التفتيش.': 'Please define the MV cable route so we can check trenches and manholes.',
   'المسار في خندق خرساني على الجانب الغربي — مرفق المقطع.': 'Route is in a concrete trench along the west side — section attached.',
   'مقترح الهندسة القيمية لشبكة الرشاشات': 'Value engineering proposal for the sprinkler network',
+  'تأخير مراجعة الصحي — مستشفى الحرية': 'Plumbing review delay — Al Horya Hospital',
+  'مرحلة الصحي والحريق في مستشفى الحرية تجاوزت المدة المحددة. برجاء التدخل وتحديد موعد التسليم.': 'The plumbing and fire fighting stage on Al Horya Hospital is past its SLA. Please step in and set a delivery date.',
   'برجاء الرد على مقترح تقليل أقطار شبكة الرشاشات في الدور الثاني (حساب هيدروليكي) قبل إرسال التقرير للعميل.':
     'Please respond to the proposal to reduce second-floor sprinkler pipe sizes (hydraulic calculation) before the report goes to the client.',
 

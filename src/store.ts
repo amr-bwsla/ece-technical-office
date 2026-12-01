@@ -521,7 +521,7 @@ export const useStore = create<State & Actions>()(
     },
     {
       name: 'tech-office-demo',
-      version: 9,
+      version: 10,
       migrate: (persisted) => {
         const prev = persisted as { lang?: Lang; currentUserId?: string; loggedIn?: boolean } | undefined
         return {

@@ -79,7 +79,7 @@ Routes (`App.tsx`): `login`, `/`, `projects[/new|/:id]`, `inquiries[/new|/:id]`,
 
 ### State and persistence
 
-- The store is persisted to localStorage under the key `tech-office-demo`, currently **`version: 9`**. `migrate` reseeds the data and keeps the visitor's language and login.
+- The store is persisted to localStorage under the key `tech-office-demo`, currently **`version: 10`**. `migrate` reseeds the data and keeps the visitor's language and login.
   - **Bump the version whenever you change the seed data or the state shape.** Otherwise existing browsers keep stale data.
 - Seed dates are generated **relative to `Date.now()`**, and `anchoredAt` records that moment. On every load, `merge` shifts all `TIME_FIELDS` forward by the elapsed time, so a demo left open for days does not turn every task late. `fastForward` still moves the scenario forward because it does not touch `anchoredAt`.
 - When you add a new timestamp field, add its name to `TIME_FIELDS` in `store.ts`. `fastForward` walks the whole state recursively and shifts only those keys, so a missing name gets left behind.
@@ -230,7 +230,7 @@ Routes (`App.tsx`): `login`, `/`, `projects[/new|/:id]`, `inquiries[/new|/:id]`,
     - `deploy.ps1` uses `ErrorActionPreference = 'Continue'` around git, because Windows PowerShell treats git's stderr output (CRLF warnings, push progress) as fatal.
 
 11. **Custom domain:** moved the demo to `https://ece.digitalbwsla.com/` (Hostinger CNAME, `public/CNAME`, Pages `cname` set through the API, HTTPS enforced).
-12. **Balanced workload (version 9).** Active steps are spread across departments (about two each). Three projects stay genuinely late (Snow City electrical, Four Seasons HVAC, Chipsy VE report), three inquiries stay overdue, and the rest are inside their SLA. Timestamps rebase to the current time on load.
+12. **Balanced workload (version 9), then one late item per user (version 10).** Active steps stay spread across departments. Each department has exactly one late stage, and every user is the recipient of at least one overdue inquiry, so any demo login shows a delay. Timestamps rebase to the current time on load.
 
 ## 11. Ideas not done yet (if the owner asks for "more")
 
